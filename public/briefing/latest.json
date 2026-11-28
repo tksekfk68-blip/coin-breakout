@@ -1,41 +1,43 @@
 {
-  "writtenAt": "2026-11-28T07:50:00+09:00",
-  "title": "옵션 만기 뒤 비트코인 6.2만 달러에서 5.87만 달러로 급락 — 코스피는 4.3% 급등했지만 코인은 '극단적 공포' 계속",
+  "writtenAt": "2026-11-29T07:50:00+09:00",
+  "title": "비트코인 6만 달러 아래 약 5.98만 달러에서 주말 횡보 — 주식은 한 주 크게 올랐지만 코인 ETF는 8일 연속 돈이 빠져요",
   "mood": "위험",
-  "moodNote": "옵션 만기 뒤 반등이 꺾였고, 공포·탐욕 지수는 12로 일주일 넘게 '극단적 공포'예요. 12월 연준 금리 인상 가능성도 93%로 거의 확실시돼요.",
+  "moodNote": "11월 한 달 비트코인이 약 26% 내렸고 ETF 유출은 역대 최대예요. 공포·탐욕 지수는 9로 '극단적 공포'이고, 12월 연준 금리 인상도 거의 확실시돼요.",
   "coin": [
-    "비트코인은 11/27 한때 62,125달러까지 올랐다가 미국 시간 오전 30분 만에 58,719달러까지 밀렸고, 이후 약 6만 달러 근처에서 하루 약 -1%였어요.",
-    "11/27 오후 5시(한국 시간) 데리비트 비트코인 옵션 약 11만 BTC(약 68억 달러어치)가 만기됐고, 정산 가격은 61,600달러였어요. 만기 직후 오히려 가격이 크게 흔들렸어요.",
-    "업비트 기준 비트코인은 11/27 밤 약 8,200만 원(하루 약 -0.5%)이었어요. 이더리움은 약 1,655달러(-2.4%), 솔라나 약 71달러, 리플 약 0.94달러예요.",
-    "하루 전체 코인 강제 청산은 약 4.8억 달러였고, 이번엔 오를 쪽(롱)이 약 2.8억 달러로 더 많이 청산됐어요. 하이퍼리퀴드(+8.5%)가 큰 코인 중 가장 강했어요.",
-    "미국 비트코인 현물 ETF는 11월 들어 약 50억 달러 넘게 빠져 월 기준 역대 최대 유출이에요. 11월 한 달 비트코인은 약 21% 내렸어요."
+    "비트코인은 11/28(토) 약 59,500~59,900달러에서 움직였어요. 금요일 62,100달러까지 올랐다가 미국 장 시작 때 58,700달러까지 밀린 뒤 반등을 다 못 지켰어요.",
+    "10/28 약 81,255달러였던 비트코인은 11/27 약 59,857달러로, 한 달 새 약 26% 내렸어요. 11/21엔 한때 약 55,000달러까지 빠졌어요.",
+    "미국 비트코인 현물 ETF는 11/27에도 3.89억 달러가 빠져 8거래일 연속 유출이에요. 11월 누적 약 57.8억 달러로 월 기준 역대 최대예요.",
+    "이더리움은 약 1,657달러, 리플 약 0.945달러, 솔라나 약 71.3달러로 큰 코인들도 힘이 없어요.",
+    "이번 주 비트코인은 약 +0.6%로, 오늘(일) 주간 마감을 이 위에서 하면 7주 연속 하락이 끝나요. 다만 아래 58,700달러가 깨지면 다시 흔들릴 수 있어요."
   ],
   "macro": [
-    "11/27 코스피는 외국인(약 1.13조 원)·기관 매수로 4.34% 오른 4,915.68, 코스닥은 8.13% 오른 708.99로 마감했어요. 원/달러 환율은 4.8원 내린 1,337.9원이었어요.",
-    "미국 증시는 블랙프라이데이 단축장에서 기술주 반등으로 S&P500이 장 초반 약 +1.1%, 나스닥 +1.6%로 출발했어요. 다만 미국 10년 국채금리는 4.89%로 올랐어요.",
-    "호르무즈 해협 유조선 공격 등으로 브렌트유가 약 97달러까지 올라 11/9 이후 최고예요. 기름값이 오르면 물가 걱정이 커져 금리 인상 압박이 세져요.",
-    "예측시장 칼시에선 12월 연준 0.25%p 인상 확률이 93%예요. 주식은 올랐지만 코인은 따라가지 못하고 있어요."
+    "미국 증시는 지난주 크게 올랐어요. S&P500 약 +5.6%, 나스닥 약 +6.7%(금요일 하루 +2.31%)로 AI·반도체주가 이끌었지만, 비트코인은 따라가지 못했어요.",
+    "미국 10년 국채금리는 약 4.89%, 달러 지수는 약 104로 5주 연속 올랐어요. 금리와 달러가 높으면 코인 같은 위험자산엔 부담이에요.",
+    "브렌트유는 금요일 95.44달러로 마감해 한 주 약 3% 올랐어요. 오늘(11/29) OPEC+ 회의에선 내년 1분기 생산량을 그대로 둘 것으로 알려졌어요.",
+    "국내는 11/27 코스피가 4.34% 오른 4,915.68, 원/달러 환율은 1,337.9원이었어요. 미국 10월 물가(PCE)가 3.8%로 다시 올라 12월 금리 인상 전망이 굳어졌어요."
   ],
   "events": [
-    {"when": "11/29(일)", "what": "OPEC+ 회의", "why": "산유량을 그대로 둘 전망이지만, 결과에 따라 유가와 물가 걱정이 달라질 수 있어요"},
-    {"when": "11/30(월)", "what": "금융위원회 증시 안정 긴급 회의(증안펀드 확대 논의)", "why": "국내 투자 심리에 영향을 줄 수 있어요"},
+    {"when": "11/29(일)", "what": "OPEC+ 회의(2027년 생산 계획)", "why": "결과에 따라 유가와 물가 걱정이 달라질 수 있어요"},
     {"when": "12/2(수) 00:00", "what": "미국 11월 ISM 제조업 지수", "why": "경기가 강하게 나오면 금리 인상 걱정이 커질 수 있어요"},
-    {"when": "12/4(금) 22:30", "what": "미국 11월 고용지표", "why": "일자리가 강하면 12/10(목) 새벽 연준 금리 인상이 더 굳어져 코인에 불리할 수 있어요"},
-    {"when": "12/10(목) 04:00", "what": "미국 연준 금리 결정", "why": "0.25%p 인상이 거의 확실시돼요. 인상 폭이나 다음 인상 신호에 따라 크게 흔들릴 수 있어요"}
+    {"when": "12/4(금) 00:00", "what": "미국 11월 ISM 서비스업 지수", "why": "서비스 물가·경기 흐름을 보여줘 금리 전망에 영향을 줘요"},
+    {"when": "12/4(금) 22:30", "what": "미국 11월 고용지표", "why": "일자리가 강하면 연준 금리 인상이 더 굳어져 코인에 불리할 수 있어요"},
+    {"when": "12/10(목) 04:00", "what": "미국 연준 금리 결정", "why": "인상이 거의 확실시돼요. 내년 추가 인상 신호에 따라 크게 흔들릴 수 있어요"}
   ],
   "strategy": [
-    "비트코인 약 6만 달러는 20일 평균선(약 65,456달러)보다도 약 6~9% 아래이고, 50일 평균선은 그보다 더 위에 있어요. 추세추종 기준으론 아직 새로 들어갈 때가 아니에요.",
-    "위로는 62,000~62,250달러와 64,600달러가 저항, 아래로는 6만 달러와 57,300달러가 지지로 거론돼요.",
+    "비트코인 약 6만 달러는 20일 평균선(약 64,500달러)보다 아래, 50일 평균선(약 71,200달러)보다는 약 16% 아래예요. 추세추종 기준으론 아직 새로 들어갈 때가 아니에요.",
+    "위로는 61,300~62,300달러와 64,600달러가 저항, 아래로는 58,700달러와 55,000달러 근처가 지지로 거론돼요.",
     "그래도 들어간다면 평소 절반 이하 크기로, 사기 전에 손절 주문부터 걸어 두세요.",
-    "주말이라 거래가 얇고, 아서 헤이즈 같은 유명 투자자는 주말 급락 가능성을 경고했어요. 가진 코인의 손절선이 걸려 있는지 먼저 확인하세요."
+    "이번 주는 고용지표, 다음 주는 금리 결정이 있어요. 큰 발표 전후엔 크게 흔들리니 가진 코인의 손절선부터 확인하세요."
   ],
   "sources": [
-    {"title": "Bitcoin.com · Bitcoin's Thanksgiving Rally Unravels as $7B Options Expiry Rocks Markets (11/27)", "url": "https://news.bitcoin.com/market-updates/bitcoins-thanksgiving-rally-unravels-as-7b-options-expiry-rocks-markets/"},
-    {"title": "CryptoTicker · Bitcoin price at $61,600 after $6.8bn options expiry (11/27)", "url": "https://cryptoticker.io/en/bitcoin-price-options-expiry-6-8-billion/"},
-    {"title": "Ted Pillows · Crypto & Finance market report (11/27)", "url": "https://tedpillows.substack.com/p/crypto-and-finance-market-report-834"},
-    {"title": "Bitcoin.com · Arthur Hayes Warns of Weekend 'Crypto Dump' as $7B in Bitcoin Options Expire (11/27)", "url": "https://news.bitcoin.com/crypto-news/bitcoin-price-arthur-hayes-weekend-dump-options-expiry"},
+    {"title": "Eurasia Business News · Crypto Market Today: Bitcoin Near $59,500 as Friday's Rebound Fades (11/28)", "url": "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/"},
+    {"title": "crypto.news · Bitcoin falls 26% in a month as ETF outflows hit $5.78B (11/28)", "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026"},
+    {"title": "Coinpaper · Can BTC Catch Up With the Nasdaq Before December? (11/28)", "url": "https://coinpaper.com/39539/bitcoin-price-prediction-can-btc-catch-up-with-the-nasdaq-before-december"},
+    {"title": "FXStreet · Bitcoin Weekly Forecast: BTC slides more than 50% from record (11/27)", "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-weekly-forecast-btc-slides-more-than-50-from-its-october-2025-record-near-126-200-202611271049"},
+    {"title": "Open Outcry · Weekly Market Wrap Up and Look Ahead (11/28)", "url": "https://openoutcrytrade.substack.com/p/weekly-market-wrap-up-and-look-ahead-95a"},
+    {"title": "FinanceFeeds · Brent Crude $95.44: OPEC+ Sets 2027 Quotas Sunday (11/28)", "url": "https://financefeeds.com/brent-crude-oil-price-95-44-saturday-day-before-opec-plus-2027-quotas-bull-98-bear-92-57/"},
+    {"title": "AP(NY1) · Stocks rise and keep Wall Street on track for big weekly gains (11/27)", "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/27/stocks-rise-and-keep-wall-street-on-track-to-close-out-an-erratic-week-with-big-gains"},
     {"title": "비즈니스코리아 · [마감 시황] 코스피 4.34% 급등 4,915선 탈환 (11/27)", "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282403"},
-    {"title": "Eurasia Business News · U.S. Stock Market Today: Tech Rebounds in Shortened Black Friday Session (11/27)", "url": "https://eurasiabusinessnews.com/2026/11/27/u-s-stock-market-today-november-27-2026-tech-rebounds-in-shortened-black-friday-session/"},
-    {"title": "The Right Trader · US Economic Calendar (일정 확인)", "url": "https://therighttrader.com/economic-calendar"}
+    {"title": "CoinMarketCap · 공포·탐욕 지수 9 표시 화면 (11/29 확인)", "url": "https://coinmarketcap.com/cmc-ai/wax/latest-updates"}
   ]
 }
