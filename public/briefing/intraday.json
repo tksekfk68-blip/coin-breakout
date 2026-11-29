@@ -1,6 +1,28 @@
 {
  "updates": [
   {
+   "at": "2026-11-29T12:10:00+09:00",
+   "level": "주의",
+   "title": "비트코인 8,060만 원 보합권인데 알트 68% 내림 — 보유 WAXP가 반등 끝 기준선(4.55원) 아래로",
+   "lines": [
+    "비트코인은 8,060만 원으로 1시간 +0.2%, 4시간 -0.3%, 24시간 -1.0%예요. 비트코인 자체는 크게 안 움직였어요.",
+    "대신 업비트 원화 코인 약 68%가 내림세예요. BLUR -14.9%, HAEDAL -8.3%, EGLD -8.3%, PUFFER -7.2%가 크게 빠졌고, ERA +7.2%, MMT +6.4%는 올랐어요.",
+    "지난 몇 시간 동안 이 움직임을 설명할 뚜렷한 뉴스는 확인 안 됐어요. 주말 동안 비트코인이 약 5만 9천 달러대에서 금요일 반등분을 되돌리는 중이고, 공포·탐욕 지수가 10(극단적 공포) 수준이라 작은 매도에도 알트가 쉽게 흔들리는 분위기예요.",
+    "WAXP: 지금 4.51원(오늘 -2.6%)으로 반등 끝 기준선 4.55원 아래예요. 다음 받침은 11월 21일 최저가였던 4.27원, 위 첫 벽은 4.87원이에요.",
+    "ARB: 지금 151원(오늘 0%)으로 첫 벽 151원에 딱 닿아 있어요. 첫 받침은 144원, 반등 끝 기준선은 133.75원, 강세 기준선은 255원이에요."
+   ],
+   "sources": [
+    {
+     "title": "Crypto Market Today, November 28, 2026: Bitcoin Near $59,500 as Friday’s Rebound Fades",
+     "url": "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/"
+    },
+    {
+     "title": "Crypto news: Ether -4% to $1,659, Fear & Greed at 10",
+     "url": "https://cryptoticker.io/en/crypto-news-ether-4-percent-fear-greed-10/"
+    }
+   ]
+  },
+  {
    "at": "2026-11-21T10:10:00+09:00",
    "level": "주의",
    "title": "비트코인 8,145만 원, 하루 -3.7% — 미국 증시·AI주 급락 여파로 원화 코인 85% 내림",
@@ -230,33 +252,6 @@
     {
      "title": "CoinCodex — Daily Market Update for Nov 01, 2026",
      "url": "https://coincodex.com/article/94686/daily-market-update-for-november-01-2026"
-    }
-   ]
-  },
-  {
-   "at": "2026-10-30T20:10:00+09:00",
-   "level": "주의",
-   "title": "비트코인 하루 -3%, 1억 440만 원대 — 바이낸스 해킹 여파 이어지고 ARB는 반등 끝 기준선 아래로",
-   "lines": [
-    "저녁 6시 30분 기준 비트코인 1억 440만 원. 하루 -3.0%, 4시간 -1.2%, 최근 1시간 -0.3%로 낙폭이 조금씩 더 커졌어요. 원화마켓 코인 약 57%가 내렸어요(아침 90%보다는 줄었어요).",
-    "가장 큰 원인은 여전히 어젯밤 바이낸스 해킹이에요. 해외 매체들은 피해 규모를 약 28억~63억 달러로 서로 다르게 보도하고 있고, 블록체인 분석업체 TRM Labs는 북한 라자루스 계열 소행으로 봤어요(바이낸스는 공식 확인 안 함). 바이낸스 출금은 아직 멈춘 상태로, 48시간 안에 재개 예정이라고 해요.",
-    "이 여파로 하루 동안 약 15억 달러(약 2조 원) 규모 선물 포지션이 강제 청산됐고, 대부분이 상승 쪽(롱)에 건 물량이었어요. 연준·ETF 같은 다른 뚜렷한 뉴스는 오늘 오후엔 확인 안 됐어요.",
-    "많이 내린 코인: MANTRA -7.2%, TRX -6.7%, GTC -6.3%. 많이 오른 코인: BEAM +35.6%, MPLX +28.2%, ELF +10%. 오른 코인은 개별 재료로 따로 움직이는 모습이에요.",
-    "WAXP 5.76원: 첫 받침(약 5.65원)과 첫 벽(약 5.90원) 사이에 있어요. 받침까지 약 2% 여유예요.",
-    "ARB 217원: 오늘 +4.3%지만 반등 끝 기준선(약 220.7원) 아래로 내려왔어요. 다시 위로 올라서는지가 관건이고, 첫 벽은 231원이에요."
-   ],
-   "sources": [
-    {
-     "title": "Blockonomi — Binance Hack Linked to North Korea’s Lazarus Group as Crypto Liquidations Top $1.5 Billion",
-     "url": "https://blockonomi.com/binance-hack-linked-to-north-koreas-lazarus-group-as-crypto-liquidations-top-1-5-billion"
-    },
-    {
-     "title": "CryptoTicker — Crypto Crash After Binance Hack: The Timeline of the Night",
-     "url": "https://cryptoticker.io/en/crypto-crash-binance-hack-timeline-liquidations/"
-    },
-    {
-     "title": "Invezz — Bitcoin price crashes below $77K amid Binance hack fears, $1.5B liquidations",
-     "url": "https://invezz.com/news/2026/10/30/bitcoin-price-crash-binance-hack-crypto-liquidations/"
     }
    ]
   }
