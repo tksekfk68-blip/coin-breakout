@@ -1,42 +1,39 @@
 {
-  "writtenAt": "2026-11-30T07:40:00+09:00",
-  "title": "비트코인 약 5.9~6만 달러에서 주말 마감 — 11월 한 달 약 23% 하락, 공포 지수 17일째 '극단적 공포'",
+  "writtenAt": "2026-12-01T07:50:00+09:00",
+  "title": "비트코인 약 5.8~5.9만 달러로 다시 밀려 — 미국 주식은 올랐지만 달러·금리 오르며 코인은 약세",
   "mood": "위험",
-  "moodNote": "ETF에서 돈이 계속 빠지고 공포·탐욕 지수는 11로 바닥권이에요. 이번 주 고용지표, 다음 주 연준 금리 인상이 남아 있어요.",
+  "moodNote": "공포·탐욕 지수가 19로 조금 올랐지만 여전히 '극단적 공포'예요. 금요일 고용지표, 다음 주 연준 금리 인상이 남아 있어요.",
   "coin": [
-    "비트코인은 11/29(일) 낮 약 59,300~60,000달러에서 움직였어요. 일요일 한때 약 58,500달러까지 밀렸고, 월요일 고점(약 64,500달러)보다 9% 넘게 낮아요.",
-    "11월 한 달 비트코인은 약 77,500달러에서 약 59,300달러로 약 23% 내렸어요. 이더리움(-27%), 솔라나(-26%), 리플(-25%) 등 큰 코인 9개가 모두 20% 넘게 빠졌어요.",
-    "미국 비트코인 현물 ETF는 11/27(금)에도 3.89억 달러가 빠져 8거래일 연속 유출이에요. 이더리움 ETF도 9거래일 동안 약 5.9억 달러가 빠졌어요.",
-    "공포·탐욕 지수는 11로 17일째 '극단적 공포'예요. WLFI는 한 주 새 65% 넘게 폭락했고, 비트웨이(BTW)는 약 77% 올라 눈에 띄었어요.",
-    "비트코인을 가장 많이 가진 회사 스트래티지는 평균 매입가(약 75,446달러)보다 가격이 낮아 손실 상태예요. 오늘(11/30) 미국 장 마감 때 MSCI 지수에서 빠져요."
+    "비트코인은 11/30(월) 잠깐 6만 달러를 되찾았다가 다시 밀려, 미국 장 마감 무렵 약 58,700달러(하루 약 -2%)였어요.",
+    "11월 한 달 비트코인은 약 23% 내려 2018년 이후 가장 나쁜 11월이었어요. 올해 들어서는 약 -32%예요.",
+    "미국 비트코인 현물 ETF에서 11월에만 약 57.8억 달러가 빠져 월간 최대 유출 기록을 새로 썼어요. 11/27(금)까지 8거래일 연속 유출이에요.",
+    "이더리움은 약 1,620달러(하루 약 -2.6%), 솔라나 약 70달러, 리플 약 0.92달러로 큰 코인들도 함께 2% 안팎 내렸어요. WLFI는 하루 약 -16%로 또 크게 빠졌어요.",
+    "스트래티지는 11/30 미국 장 마감 기준으로 MSCI 미국 지수에서 빠졌어요. 지수 펀드들의 매도는 이번에 마무리돼요."
   ],
   "macro": [
-    "미국 10월 물가(PCE)가 3.8%, 근원 3.3%로 높게 나와 12월 연준 금리 인상이 거의 확실시돼요. 연준은 11/28부터 발언을 쉬는 기간이에요.",
-    "미국 10년 국채금리는 11/13 약 5.15%에서 지난 수요일 약 4.85%로 내려왔어요. 금리가 조금 내려온 건 위험자산에 숨통이에요.",
-    "OPEC+는 11/29 회의에서 내년 1분기 생산량을 그대로 두고, 2027년 목표는 내년 6/6 회의로 미뤘어요. 이라크가 생산 능력 평가에 반대했기 때문이에요.",
-    "국내는 11/27(금) 코스피가 4.34% 오른 4,915.68, 원/달러 환율은 1,337.9원이었어요. 주식은 강한데 코인은 따라가지 못하고 있어요."
+    "미국 주식은 11/30 AI주 강세로 나스닥 +1.45%, S&P500 +0.65% 올랐어요. 하지만 코인은 따라가지 못했어요.",
+    "달러가 주요 통화 대비 모두 올랐고, 미국 10년 국채금리는 약 4.95%, 2년물은 약 4.76%로 올랐어요. 달러·금리 상승은 코인에 부담이에요.",
+    "국내는 11/30(월) 증시안정펀드 가동과 외국인 3조 원대 순매수로 코스피가 6.21% 급등한 5,221.17에 마감했어요. 원/달러 환율은 13.1원 내린 1,324.8원이었어요.",
+    "미국 유가(WTI)는 약 82달러대로 소폭 내렸어요. 미국 12월 금리 인상은 여전히 시장 가격에 반영돼 있어요."
   ],
   "events": [
-    {"when": "12/1(화) 06:00", "what": "스트래티지 MSCI 지수 제외(미국 11/30 장 마감 기준)", "why": "비트코인 대표 기업 주식에서 돈이 빠지면 코인 심리에도 영향을 줄 수 있어요"},
-    {"when": "12/2(수) 00:00", "what": "미국 11월 ISM 제조업 지수·10월 구인 건수", "why": "경기가 강하게 나오면 금리 인상 걱정이 커질 수 있어요"},
+    {"when": "12/2(수) 00:00", "what": "미국 11월 ISM 제조업 지수(예상 55.0)·10월 구인 건수", "why": "경기가 강하게 나오면 금리 인상 걱정이 커질 수 있어요"},
     {"when": "12/4(금) 00:00", "what": "미국 11월 ISM 서비스업 지수", "why": "서비스 물가 흐름을 보여줘 금리 전망에 영향을 줘요"},
-    {"when": "12/4(금) 22:30", "what": "미국 11월 고용지표(예상 약 9만 명, 실업률 4.1%)", "why": "금리 결정 전 마지막 큰 지표예요. 강하면 코인에 불리할 수 있어요"},
-    {"when": "12/10(목) 04:00", "what": "미국 연준 금리 결정", "why": "인상이 거의 확실시돼요. 추가 인상 신호에 따라 크게 흔들릴 수 있어요"}
+    {"when": "12/4(금) 22:30", "what": "미국 11월 고용지표", "why": "금리 결정 전 마지막 큰 지표예요. 강하면 코인에 불리할 수 있어요"},
+    {"when": "12/10(목) 04:00", "what": "미국 연준 금리 결정(12/8~9 회의)", "why": "0.25%p 인상이 예상돼요. 앞으로의 금리 전망에 따라 크게 흔들릴 수 있어요"}
   ],
   "strategy": [
-    "비트코인 약 5.9만 달러는 20일 평균선(약 64,300달러)보다 약 8% 아래이고, 50일·200일 평균선보다도 아래예요. 추세추종 기준으론 아직 새로 들어갈 때가 아니에요.",
-    "아래로는 55,000~58,000달러가 지지, 위로는 60,000~62,000달러가 저항으로 거론돼요. 지지가 깨지면 한 번 더 크게 흔들릴 수 있어요.",
+    "비트코인 약 5.9만 달러는 50일·200일 평균선보다 한참 아래예요. 추세추종 기준으론 아직 새로 들어갈 때가 아니에요.",
+    "분석가들은 62,200달러 위에서 마감해야 반등을 믿을 수 있다고 봐요. 아래로는 11/21 저점 약 55,100달러가 중요한 바닥이에요.",
     "그래도 들어간다면 평소 절반 이하 크기로, 사기 전에 손절 주문부터 걸어 두세요.",
-    "금요일 밤 고용지표, 다음 주 금리 결정 전후엔 변동이 커요. 가진 코인의 손절선부터 다시 확인하세요."
+    "금요일 밤 고용지표와 다음 주 금리 결정 전후엔 변동이 커요. 가진 코인의 손절선부터 다시 확인하세요."
   ],
   "sources": [
-    {"title": "crypto.news · Bitcoin price falls below $59K as WLFI crashes 65%, BTW surges 77% (11/29)", "url": "https://crypto.news/crypto-market-watch-bitcoin-wlfi-rain-bitway/"},
-    {"title": "Bitcoin.com · Crypto Fear and Greed Index Hits 11 as 'Extreme Fear' Enters 17th Straight Day (11/29)", "url": "https://news.bitcoin.com/market-updates/crypto-fear-and-greed-index-hits-11-as-extreme-fear-enters-17th-straight-day/"},
-    {"title": "Blockchain Reporter · Why Every Major Crypto Fell 20% In November (11/29)", "url": "https://blockchainreporter.net/crypto-november-2026-all-majors-down-20-percent/"},
-    {"title": "Bitcoin.com · Saylor Hints at Fresh Bitcoin Buy as Strategy Sits Underwater (11/29)", "url": "https://news.bitcoin.com/featured/the-dots-add-up-saylor-hints-at-fresh-bitcoin-buy-as-strategy-sits-underwater/"},
-    {"title": "FinancialMarkets.com · Traders & Quants — Sunday Look Ahead (11/29)", "url": "https://www.financialmarkets.com/article/traders-quants-sunday-look-ahead-9d7b"},
-    {"title": "CMS Investments · Week Ahead: The Last Jobs Report Before the Hike (11/29)", "url": "https://cmsinvestments.substack.com/p/week-ahead-the-last-jobs-report-before"},
-    {"title": "FinChannel · OPEC+ Leaves 2027 Quotas Unpublished as Capacity Talks Continue (11/29)", "url": "https://finchannel.com/opec-leaves-2027-quotas-unpublished-as-capacity-talks-continue/143342/world-2/2026/11/"},
-    {"title": "비즈니스코리아 · [마감 시황] 코스피 4.34% 급등 4,915선 탈환 (11/27)", "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282403"}
+    {"title": "crypto.news · Bitcoin traders eye $62,200 after $5.78B in ETF outflows (11/30)", "url": "https://crypto.news/bitcoin-etf-outflows-december-outlook/"},
+    {"title": "TradingGain · Why is crypto down today? Bitcoin Down 3.8% to $58,000 (11/30)", "url": "https://tradinggain.io/news/crypto-market-today-1-december-2026-3459/"},
+    {"title": "The Company Chronicle · Crypto prices today, November 30, 2026 (11/30)", "url": "https://thecompanychronicle.com/story/crypto-prices-today-november-30-2026"},
+    {"title": "investingLive · Americas FX news wrap 30 Nov: AI stocks lift Nasdaq as the dollar and yields rise (11/30)", "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"},
+    {"title": "Bitcoin Magazine · MSCI removes Strategy (MSTR) from USA Index (11/11)", "url": "https://bitcoinmagazine.com/markets/msci-removes-strategy-mstr-usa-index"},
+    {"title": "비즈니스코리아 · [마감 시황] 코스피, '증안펀드' 가동에 6.21% 폭등하며 5,220선 탈환 (11/30)", "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282528"}
   ]
 }

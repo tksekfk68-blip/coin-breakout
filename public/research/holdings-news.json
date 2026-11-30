@@ -1,20 +1,20 @@
 {
-  "writtenAt": "2026-11-30T07:40:00+09:00",
+  "writtenAt": "2026-12-01T07:50:00+09:00",
   "coins": {
     "KRW-WAXP": {
-      "summary": "11/29 하루 약 -5.7%로 약 0.00327달러까지 밀렸어요. 최근 2주 안에 새 호재·악재 공지나 큰손 소식은 없어요.",
+      "summary": "약 0.0033달러 근처에서 힘없이 움직여요. 최근 2주 안에 왁스 자체의 새 호재·악재 공지나 큰손 소식은 없어요.",
       "good": [
-        "11/26 하루 약 +3.4% 오르며 거래액이 약 2,480만 달러로 크게 늘었던 적이 있어요(코인마켓캡)",
+        "11/26 하루 약 +3.4% 오르며 거래액이 크게 늘었던 적이 있어요(코인마켓캡)",
         "최근 2주 안에 새로운 해킹·사고나 상장폐지 소식은 나오지 않았어요"
       ],
       "bad": [
-        "11/29 하루 약 -5.7%로 약 0.00327달러까지 내렸고, 거래액은 약 63% 줄었어요. 사려는 힘이 빠졌다는 뜻이에요(코인마켓캡)",
+        "11/29 하루 약 -5.7%로 약 0.00327달러까지 내렸고 거래액은 약 63% 줄었어요. 사려는 힘이 약하다는 뜻이에요(코인마켓캡)",
         "30일 기준 약 -23%예요. 지지선 약 0.00312달러가 깨지면 새 저점이 나올 수 있다는 분석이에요(코인마켓캡)",
         "최근 2주 안에 나온 왁스 자체의 호재(업그레이드·제휴·상장) 소식은 찾지 못했어요",
-        "코인 시장 전체가 '극단적 공포'(공포·탐욕 지수 10~11)라 작은 코인일수록 흔들림이 커요"
+        "비트코인이 11/30 다시 5.8만 달러대로 밀리며 시장 전체가 '극단적 공포'라, 작은 코인일수록 흔들림이 커요"
       ],
       "onchain": [
-        "확인된 큰손 움직임 없음 — 최근 2주(11/16~11/30) 안에 아캄·룩온체인·웨일얼럿이 공개한 왁스 큰손 소식은 찾지 못했어요"
+        "확인된 큰손 움직임 없음 — 최근 2주(11/17~12/1) 안에 아캄·룩온체인·웨일얼럿이 공개한 왁스 큰손 소식은 찾지 못했어요"
       ],
       "upcoming": [],
       "sources": [
@@ -23,20 +23,20 @@
       ]
     },
     "KRW-ARB": {
-      "summary": "약 0.11달러에서 일주일째 제자리예요. 아비트럼 위 USDG 스테이블코인은 역대 최고지만 ARB 가격으론 이어지지 않고 있어요. 다음 토큰 해제는 12/16이에요.",
+      "summary": "약 0.11달러에서 제자리예요. 아비트럼 위 스테이블코인은 크게 늘었지만 ARB 가격으론 이어지지 않고 있어요. 다음 토큰 해제는 12/16이에요.",
       "good": [
-        "아비트럼 원 위 USDG 스테이블코인 발행량이 두 달도 안 돼 5배 넘게 늘어 7,600만 달러를 넘겼어요. 역대 최고예요(토큰포스트, 11/29)",
-        "11/29 기준 MACD가 신호선을 위로 넘었어요. 하락 힘이 조금 약해졌다는 신호로 볼 수 있어요",
-        "11/25 힌칼이 아비트럼 스테이블코인을 비공개 지갑으로 받을 수 있게 연결했어요"
+        "아비트럼 원은 11/19까지 일주일 동안 스테이블코인이 약 3.3억 달러 늘어 모든 체인 중 1위였어요(크립토데일리, 11/21)",
+        "아비트럼 원 위 USDG 스테이블코인 발행량이 7,600만 달러를 넘겨 역대 최고예요(토큰포스트, 11/29)",
+        "11/29 기준 MACD가 신호선을 위로 넘었어요. 하락 힘이 조금 약해졌다는 신호로 볼 수 있어요"
       ],
       "bad": [
         "약 0.11달러로 50일·200일 평균선(둘 다 약 0.14달러)보다 아래예요. 30일 기준 약 -27%예요(토큰포스트, 11/29)",
         "수수료를 ETH로 내기 때문에 스테이블코인이 늘어도 ARB를 사는 수요로는 잘 이어지지 않는다는 분석이에요",
-        "위로는 0.12달러가 저항이에요. 아래로는 다음 지지가 약 0.083달러로, 지금보다 약 26% 낮아요(크립토데일리, 11/29)",
-        "11/16 팀·투자자 몫 약 9,265만 ARB(약 1,250만 달러어치)가 풀렸고, 매달 비슷한 물량 해제가 이어져요"
+        "위로는 0.12~0.13달러가 저항이에요. 아래로는 다음 지지가 약 0.083달러로, 지금보다 약 25% 낮아요(크립토데일리)",
+        "11/16 팀·투자자 몫 약 9,265만 ARB가 풀렸고, 매달 비슷한 물량 해제가 이어져요"
       ],
       "onchain": [
-        "확인된 큰손 움직임 없음 — 최근 2주(11/16~11/30) 안에 아캄·룩온체인·웨일얼럿이 공개한 ARB 큰손 거래소 입출금은 찾지 못했어요"
+        "확인된 큰손 움직임 없음 — 최근 2주(11/17~12/1) 안에 아캄·룩온체인·웨일얼럿이 공개한 ARB 큰손 거래소 입출금은 찾지 못했어요"
       ],
       "upcoming": [
         {"when": "12/6(일)", "what": "로빈후드 체인×아비트럼 멘토링 2기 신청 마감", "why": "개발자 유입 소식이지만 가격 영향은 작을 수 있어요"},
@@ -44,9 +44,8 @@
       ],
       "sources": [
         {"title": "TokenPost · Arbitrum's ARB Holds Near $0.11 as USDG Supply Tops $76M (11/29)", "url": "https://www.tokenpost.com/news/investing/64538"},
+        {"title": "CryptoDaily · Arbitrum's $327M Stablecoin Gain Fails to Lift ARB as Sellers Keep Control (11/21)", "url": "https://cryptodaily.co.uk/2026/11/arbitrums-327m-stablecoin-gain-fails-to-lift-arb-as-sellers-keep-control"},
         {"title": "CryptoDaily · Arbitrum Price Prediction: ARB Consolidation Forecasts 26% Crash Toward $0.08 (11/29)", "url": "https://cryptodaily.co.uk/2026/11/arbitrum-price-prediction-arb-consolidation-forecasts-26-crash-toward-0-08"},
-        {"title": "CryptoDaily · ARB Unlocks $12.5M in Arbitrum for Team and Investors (11/17)", "url": "https://cryptodaily.co.uk/2026/11/arb-unlocks-12-5m-in-arbitrum-for-team-and-investors-as-extreme-fear-grips-crypto"},
-        {"title": "BitcoinWorld · Arbitrum Adds Private Stablecoin Deposits via Hinkal (11/26)", "url": "https://bitcoinworld.co.in/arbitrum-hinkal-private-stablecoin-deposits"},
         {"title": "Tokenomist · Arbitrum (ARB) Unlock Events", "url": "https://tokenomist.ai/arbitrum/unlock-events"}
       ]
     }
